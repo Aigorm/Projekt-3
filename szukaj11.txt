@@ -1,0 +1,4 @@
+init 0 0 R init
+init 1 1 R init
+init 1 1 R sprawdz
+sprawdz 1 1 * halt_znaleziono

@@ -1,0 +1,5 @@
+init 1 1 R init
+init 0 1 R szukaj_konca
+szukaj_konca 1 1 R szukaj_konca
+szukaj_konca _ _ L kasuj_ostatni
+kasuj_ostatni 1 _ * haltOK
